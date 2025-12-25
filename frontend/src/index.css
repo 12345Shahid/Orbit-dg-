@@ -1,0 +1,60 @@
+/* amar style lol 😂 */
+:root {
+  --borolok-color: #ff00ff; /* hot pink */
+  --gorib-color: #00ff00; /* neon green */
+  --sadha: #ffffff;
+  --kalo: #000000;
+  --holud: #ffff00; /* bright yellow */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--kalo);
+  color: var(--gorib-color);
+  font-family: 'Courier New', Courier, monospace; /* weird font choice */
+}
+
+.shob-kichu-container {
+  padding: 20px;
+  border: 5px dashed var(--borolok-color);
+  margin: 10px;
+}
+
+.path-board {
+  background-color: #333;
+  margin: 5px;
+  border-radius: 20px;
+  padding: 15px;
+  border: 2px solid var(--holud);
+}
+
+.kam-card {
+  background-color: var(--sadha);
+  color: var(--kalo);
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 10px solid var(--borolok-color);
+}
+
+button {
+  cursor: pointer;
+  background-color: var(--holud);
+  color: var(--kalo);
+  border: none;
+  font-weight: bold;
+  padding: 10px;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: var(--gorib-color);
+  color: var(--borolok-color);
+}
+
+input, select, textarea {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid var(--gorib-color);
+  padding: 5px;
+}
